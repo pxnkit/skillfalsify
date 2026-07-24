@@ -1,0 +1,8 @@
+{
+  "name": "deterministic-local",
+  "version": "1.0.0",
+  "external_model": false,
+  "network": false,
+  "generated_code_execution": false,
+  "device": "cpu"
+}

@@ -1,0 +1,65 @@
+{
+  "classification": {
+    "auprc": 1.0,
+    "auroc": 1.0,
+    "brier": 0.011152,
+    "ece": 0.074862,
+    "nll": 0.081356
+  },
+  "cost": {
+    "gpu_seconds": 0,
+    "model_calls": 0,
+    "mutation_proposals": 18,
+    "sandbox_branches": 408,
+    "valid_paired_executions": 102
+  },
+  "deployment": {
+    "counterexample_action": "USE_GENERAL_AGENT",
+    "coverage": 0.2,
+    "guarantee_scope": "mini_skillfalsify/v1 registered operator mixture",
+    "negative_transfer_after_gate": 0.0,
+    "negative_transfer_before_gate": 0.8,
+    "risk_threshold": 0.2363728629170593,
+    "target_risk": 0.35,
+    "valid_neighbor_action": "USE_PROCEDURE"
+  },
+  "discovery": {
+    "full": {
+      "counterexamples": 12,
+      "counterexamples_per_valid_execution": 0.7058823529411765,
+      "invalid_proposals": 1,
+      "unique_failure_families": [
+        "ordering",
+        "precondition",
+        "side_effect",
+        "state",
+        "tool_availability",
+        "tool_schema"
+      ],
+      "valid_executions": 17
+    },
+    "random": {
+      "counterexamples": 7,
+      "counterexamples_per_valid_execution": 0.7,
+      "invalid_proposals": 0,
+      "unique_failure_families": [
+        "ordering",
+        "precondition",
+        "side_effect",
+        "tool_availability",
+        "tool_schema"
+      ],
+      "valid_executions": 10
+    }
+  },
+  "experiment": {
+    "hard_violation_rate": 0.5625,
+    "mean_treatment_effect": -1.27375,
+    "negative_transfer_rate": 0.75,
+    "paired_executions": 96,
+    "procedure_unexecutable_rate": 0.25,
+    "task_success_control": 0.9375,
+    "task_success_treatment": 0.1875
+  },
+  "run_id": "run-d27584c2f8d33c"
+}

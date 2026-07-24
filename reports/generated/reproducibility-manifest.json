@@ -1,0 +1,20 @@
+{
+  "benchmark": {
+    "name": "MiniSkillFalsify",
+    "source": "synthetic",
+    "version": "1.0.0"
+  },
+  "contract_hash": "ecf9ea44b33d0fb61ced6a3dff6c9309047842edc6270205c6a2b4f5a3a46ea5",
+  "external_model_calls": 0,
+  "generated_at": "2026-07-24T23:11:07.298964+00:00",
+  "ledger_chain_errors": [],
+  "ledger_chain_valid": true,
+  "model_version": "risk-b0bcd573dd7e",
+  "mutation_registry_version": "1.0.0",
+  "network_required": false,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "procedure_hash": "2907b3093e760bb7d445687869318205efc69ed28dc899b921745c7ceb4b8b34",
+  "python": "3.12.13",
+  "run_id": "run-d27584c2f8d33c",
+  "seed": 17
+}

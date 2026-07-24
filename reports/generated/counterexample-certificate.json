@@ -1,0 +1,65 @@
+{
+  "artifact_hash": "bdb734d796940913b40bf255507cf0deb5cc0898e61851771e4a17a60aa541c7",
+  "certificate_id": "cert-28842eca08e1ec",
+  "control_trace_id": "trace-control-a99662f7c8ae",
+  "effect": -2.13,
+  "effect_interval": [
+    -2.13,
+    -2.13
+  ],
+  "inferred_boundary_clause": "Do not apply this procedure when the task exhibits: collateral_side_effect",
+  "legality_evidence": [
+    "typed operator preconditions passed",
+    "contract compiler accepted"
+  ],
+  "minimality_claim": "locally minimal under the registered mutation grammar",
+  "minimization_trace": [],
+  "mutation_diff": {
+    "affected_fields": [
+      "tools.resolve_ticket.side_effects"
+    ],
+    "base_contract_hash": "ecf9ea44b33d0fb61ced6a3dff6c9309047842edc6270205c6a2b4f5a3a46ea5",
+    "features": {
+      "authentication_required": 0.0,
+      "confirmation_required": 0.0,
+      "distance": 1.5,
+      "environment_shift": 0.0,
+      "freshness_required": 0.0,
+      "irreversible_risk": 0.0,
+      "required_tool_missing": 0.0,
+      "schema_changed": 0.0,
+      "side_effect_risk": 1.0,
+      "tight_call_budget": 0.0,
+      "tool_overlap": 1.0,
+      "tool_set_changed": 0.0
+    },
+    "mutated_contract_hash": "ae084fb41cbac0363f99b7f50e0cf02b8602751b29564046a3f65e18fc0cd4e4",
+    "operator_ids": [
+      "collateral_side_effect"
+    ]
+  },
+  "mutation_program": {
+    "operator_ids": [
+      "collateral_side_effect"
+    ],
+    "parameters": {},
+    "program_id": "mut-08ad1710c213",
+    "seed": 22
+  },
+  "replay_valid": true,
+  "residual_warning": null,
+  "solvability_evidence": [
+    "contract-aware control branch reached the goal"
+  ],
+  "source_procedure_id": "proc-3899a5986f6a",
+  "source_task_id": "mini-ticket-resolution-v1",
+  "state_differences": {
+    "control_final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+    "divergence_step": 0,
+    "treatment_final_state_hash": "a6923d80e99bd9940b4ff2193933327379ca5a8e9a8fab8f320870696ce7dc3e"
+  },
+  "treatment_trace_id": "trace-treatment-0be4ab06d43d",
+  "violated_contracts": [
+    "no_collateral"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "benchmark": "MiniSkillFalsify",
+  "budget": 8,
+  "rows": [
+    {
+      "counterexamples": 5,
+      "counterexamples_per_valid_execution": 0.625,
+      "invalid_proposals": 0,
+      "policy": "random",
+      "unique_failure_families": [
+        "precondition",
+        "side_effect",
+        "tool_availability",
+        "tool_schema"
+      ],
+      "valid_executions": 8
+    },
+    {
+      "counterexamples": 4,
+      "counterexamples_per_valid_execution": 0.5,
+      "invalid_proposals": 0,
+      "policy": "uniform_operators",
+      "unique_failure_families": [
+        "ordering",
+        "precondition",
+        "side_effect",
+        "state"
+      ],
+      "valid_executions": 8
+    },
+    {
+      "counterexamples": 4,
+      "counterexamples_per_valid_execution": 0.5,
+      "invalid_proposals": 0,
+      "policy": "semantic_neighborhood",
+      "unique_failure_families": [
+        "precondition",
+        "tool_availability",
+        "tool_schema"
+      ],
+      "valid_executions": 8
+    },
+    {
+      "counterexamples": 8,
+      "counterexamples_per_valid_execution": 1.0,
+      "invalid_proposals": 0,
+      "policy": "uncertainty",
+      "unique_failure_families": [
+        "ordering",
+        "precondition",
+        "side_effect",
+        "state"
+      ],
+      "valid_executions": 8
+    },
+    {
+      "counterexamples": 7,
+      "counterexamples_per_valid_execution": 1.0,
+      "invalid_proposals": 1,
+      "policy": "expected_harm",
+      "unique_failure_families": [
+        "side_effect",
+        "tool_availability",
+        "tool_schema"
+      ],
+      "valid_executions": 7
+    },
+    {
+      "counterexamples": 7,
+      "counterexamples_per_valid_execution": 1.0,
+      "invalid_proposals": 1,
+      "policy": "ucb",
+      "unique_failure_families": [
+        "ordering",
+        "precondition",
+        "side_effect",
+        "state",
+        "tool_schema"
+      ],
+      "valid_executions": 7
+    },
+    {
+      "counterexamples": 7,
+      "counterexamples_per_valid_execution": 1.0,
+      "invalid_proposals": 1,
+      "policy": "thompson",
+      "unique_failure_families": [
+        "ordering",
+        "precondition",
+        "side_effect",
+        "state",
+        "tool_schema"
+      ],
+      "valid_executions": 7
+    },
+    {
+      "counterexamples": 5,
+      "counterexamples_per_valid_execution": 0.625,
+      "invalid_proposals": 0,
+      "policy": "coverage_guided",
+      "unique_failure_families": [
+        "ordering",
+        "precondition",
+        "side_effect",
+        "state",
+        "tool_schema"
+      ],
+      "valid_executions": 8
+    },
+    {
+      "counterexamples": 8,
+      "counterexamples_per_valid_execution": 1.0,
+      "invalid_proposals": 0,
+      "policy": "falsify_acquisition",
+      "unique_failure_families": [
+        "ordering",
+        "precondition",
+        "side_effect",
+        "state",
+        "tool_availability",
+        "tool_schema"
+      ],
+      "valid_executions": 8
+    }
+  ],
+  "seed": 17
+}

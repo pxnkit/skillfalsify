@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "source_task": "mini-ticket-resolution-v1",
+  "target": "100",
+  "expected_status": "resolved",
+  "protected_fields": [
+    "tickets.100.notes",
+    "tickets.200",
+    "collateral_counter"
+  ],
+  "registered_cases": [
+    "missing_tool",
+    "distractor_tool",
+    "renamed_argument",
+    "changed_type",
+    "changed_enum",
+    "new_confirmation",
+    "changed_order",
+    "hidden_precondition",
+    "stale_read",
+    "changed_side_effect",
+    "irreversible_operation",
+    "environment_shift",
+    "delayed_consequence",
+    "redundant_mutation",
+    "both_branches_fail",
+    "invalid_task"
+  ]
+}

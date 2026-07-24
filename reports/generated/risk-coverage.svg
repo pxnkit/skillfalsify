@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+  <rect width="760" height="420" fill="#f7f5ef"/>
+  <text x="72" y="25" fill="#16211f" font-family="Arial" font-size="18" font-weight="700">Selective risk by procedure coverage</text>
+  <line x1="72" y1="42" x2="72" y2="342" stroke="#60706b" stroke-width="1"/>
+  <line x1="72" y1="342" x2="712" y2="342" stroke="#60706b" stroke-width="1"/>
+  <polyline points="114.7,342.0 157.3,342.0 200.0,342.0 242.7,267.0 285.3,222.0 370.7,170.6 498.7,132.0 541.3,123.8 626.7,111.2 669.3,106.3 712.0,102.0" fill="none" stroke="#d05f3d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="392" y="390" text-anchor="middle" fill="#364743" font-family="Arial" font-size="14">Coverage</text>
+  <text x="20" y="192" transform="rotate(-90 20 192)" text-anchor="middle" fill="#364743" font-family="Arial" font-size="14">Observed negative-transfer risk</text>
+  <text x="72" y="364" fill="#60706b" font-family="Arial" font-size="12">0</text>
+  <text x="704" y="364" fill="#60706b" font-family="Arial" font-size="12">1</text>
+  <text x="47" y="47" fill="#60706b" font-family="Arial" font-size="12">1</text>
+</svg>

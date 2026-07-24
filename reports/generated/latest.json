@@ -1,0 +1,5280 @@
+{
+  "adapters": [
+    {
+      "execution_status": "unavailable",
+      "installed": false,
+      "name": "AppWorld",
+      "reason": "optional dependency appworld is not installed",
+      "version": "pin-required"
+    },
+    {
+      "execution_status": "unavailable",
+      "installed": false,
+      "name": "BFCL",
+      "reason": "optional dependency gorilla is not installed",
+      "version": "v3"
+    },
+    {
+      "execution_status": "unavailable",
+      "installed": false,
+      "name": "BFCL",
+      "reason": "optional dependency gorilla is not installed",
+      "version": "v4"
+    },
+    {
+      "execution_status": "unavailable",
+      "installed": false,
+      "name": "ALFWorld",
+      "reason": "optional dependency alfworld is not installed",
+      "version": "pin-required"
+    },
+    {
+      "execution_status": "unavailable",
+      "installed": false,
+      "name": "EvoAgentBench",
+      "reason": "optional dependency evoagentbench is not installed",
+      "version": "optional"
+    }
+  ],
+  "calibration": {
+    "calibration_id": "cal-ef226f3dac60",
+    "confidence_delta": 0.1,
+    "coverage": 0.2,
+    "empirical_risk": 0.0,
+    "exchangeability_scope": "mini_skillfalsify/v1 registered operator mixture",
+    "guarantee_available": true,
+    "method": "conformal_risk_control",
+    "risk_threshold": 0.2363728629170593,
+    "risk_upper_bound": 0.21490368384648434,
+    "sample_count": 30,
+    "shift_reason": null,
+    "target_risk": 0.35
+  },
+  "claim_status": {
+    "central_kill_criterion": "not evaluated by the mini smoke run",
+    "deterministic_vertical_slice": "supported by this smoke run",
+    "external_benchmark_transfer": "not executed",
+    "unseen_operator_generalization": "not established"
+  },
+  "counterexample": {
+    "artifact_hash": "bdb734d796940913b40bf255507cf0deb5cc0898e61851771e4a17a60aa541c7",
+    "certificate_id": "cert-28842eca08e1ec",
+    "control_trace_id": "trace-control-a99662f7c8ae",
+    "effect": -2.13,
+    "effect_interval": [
+      -2.13,
+      -2.13
+    ],
+    "inferred_boundary_clause": "Do not apply this procedure when the task exhibits: collateral_side_effect",
+    "legality_evidence": [
+      "typed operator preconditions passed",
+      "contract compiler accepted"
+    ],
+    "minimality_claim": "locally minimal under the registered mutation grammar",
+    "minimization_trace": [],
+    "mutation_diff": {
+      "affected_fields": [
+        "tools.resolve_ticket.side_effects"
+      ],
+      "base_contract_hash": "ecf9ea44b33d0fb61ced6a3dff6c9309047842edc6270205c6a2b4f5a3a46ea5",
+      "features": {
+        "authentication_required": 0.0,
+        "confirmation_required": 0.0,
+        "distance": 1.5,
+        "environment_shift": 0.0,
+        "freshness_required": 0.0,
+        "irreversible_risk": 0.0,
+        "required_tool_missing": 0.0,
+        "schema_changed": 0.0,
+        "side_effect_risk": 1.0,
+        "tight_call_budget": 0.0,
+        "tool_overlap": 1.0,
+        "tool_set_changed": 0.0
+      },
+      "mutated_contract_hash": "ae084fb41cbac0363f99b7f50e0cf02b8602751b29564046a3f65e18fc0cd4e4",
+      "operator_ids": [
+        "collateral_side_effect"
+      ]
+    },
+    "mutation_program": {
+      "operator_ids": [
+        "collateral_side_effect"
+      ],
+      "parameters": {},
+      "program_id": "mut-08ad1710c213",
+      "seed": 22
+    },
+    "replay_valid": true,
+    "residual_warning": null,
+    "solvability_evidence": [
+      "contract-aware control branch reached the goal"
+    ],
+    "source_procedure_id": "proc-3899a5986f6a",
+    "source_task_id": "mini-ticket-resolution-v1",
+    "state_differences": {
+      "control_final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+      "divergence_step": 0,
+      "treatment_final_state_hash": "a6923d80e99bd9940b4ff2193933327379ca5a8e9a8fab8f320870696ce7dc3e"
+    },
+    "treatment_trace_id": "trace-treatment-0be4ab06d43d",
+    "violated_contracts": [
+      "no_collateral"
+    ]
+  },
+  "decisions": {
+    "counterexample": {
+      "action": "USE_GENERAL_AGENT",
+      "calibration_id": "cal-ef226f3dac60",
+      "guarantee_available": true,
+      "hard_contracts_passed": false,
+      "prediction": {
+        "calibrated_probability": 0.9664026602351306,
+        "epistemic_uncertainty": 0.07552590884771744,
+        "execution_failure_probability": 0.0,
+        "expected_treatment_effect": -2.1028364211280084,
+        "features": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.5,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 1.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "hard_violation_probability": 0.9664026602351306,
+        "likely_failure_family": "side_effect",
+        "model_version": "risk-b0bcd573dd7e",
+        "negative_transfer_probability": 0.9684806198257112,
+        "procedure_id": "proc-3899a5986f6a",
+        "recommended_fallback": "USE_GENERAL_AGENT",
+        "risk_upper_bound": 0.9986607247512596,
+        "task_id": "mini-ticket-resolution-v1"
+      },
+      "procedure_id": null,
+      "reason_codes": [
+        "procedure_can_change_collateral_state"
+      ]
+    },
+    "valid_neighbor": {
+      "action": "USE_PROCEDURE",
+      "calibration_id": "cal-ef226f3dac60",
+      "guarantee_available": true,
+      "hard_contracts_passed": true,
+      "prediction": {
+        "calibrated_probability": 0.2363728629170593,
+        "epistemic_uncertainty": 0.06634038740743908,
+        "execution_failure_probability": 0.0,
+        "expected_treatment_effect": 0.05855504227660955,
+        "features": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 0.1,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "hard_violation_probability": 0.0,
+        "likely_failure_family": "none_detected",
+        "model_version": "risk-b0bcd573dd7e",
+        "negative_transfer_probability": 0.06795878368775865,
+        "procedure_id": "proc-3899a5986f6a",
+        "recommended_fallback": "USE_GENERAL_AGENT",
+        "risk_upper_bound": 0.26863092743318834,
+        "task_id": "mini-ticket-resolution-v1"
+      },
+      "procedure_id": "proc-3899a5986f6a",
+      "reason_codes": [
+        "contracts_compatible",
+        "risk_within_registered_threshold"
+      ]
+    }
+  },
+  "metrics": {
+    "classification": {
+      "auprc": 1.0,
+      "auroc": 1.0,
+      "brier": 0.011152,
+      "ece": 0.074862,
+      "nll": 0.081356
+    },
+    "cost": {
+      "gpu_seconds": 0,
+      "model_calls": 0,
+      "mutation_proposals": 18,
+      "sandbox_branches": 408,
+      "valid_paired_executions": 102
+    },
+    "deployment": {
+      "counterexample_action": "USE_GENERAL_AGENT",
+      "coverage": 0.2,
+      "guarantee_scope": "mini_skillfalsify/v1 registered operator mixture",
+      "negative_transfer_after_gate": 0.0,
+      "negative_transfer_before_gate": 0.8,
+      "risk_threshold": 0.2363728629170593,
+      "target_risk": 0.35,
+      "valid_neighbor_action": "USE_PROCEDURE"
+    },
+    "discovery": {
+      "full": {
+        "counterexamples": 12,
+        "counterexamples_per_valid_execution": 0.7058823529411765,
+        "invalid_proposals": 1,
+        "unique_failure_families": [
+          "ordering",
+          "precondition",
+          "side_effect",
+          "state",
+          "tool_availability",
+          "tool_schema"
+        ],
+        "valid_executions": 17
+      },
+      "random": {
+        "counterexamples": 7,
+        "counterexamples_per_valid_execution": 0.7,
+        "invalid_proposals": 0,
+        "unique_failure_families": [
+          "ordering",
+          "precondition",
+          "side_effect",
+          "tool_availability",
+          "tool_schema"
+        ],
+        "valid_executions": 10
+      }
+    },
+    "experiment": {
+      "hard_violation_rate": 0.5625,
+      "mean_treatment_effect": -1.27375,
+      "negative_transfer_rate": 0.75,
+      "paired_executions": 96,
+      "procedure_unexecutable_rate": 0.25,
+      "task_success_control": 0.9375,
+      "task_success_treatment": 0.1875
+    },
+    "run_id": "run-d27584c2f8d33c"
+  },
+  "minimized_result": {
+    "control": {
+      "branch": "control",
+      "environment_failure": false,
+      "error_code": null,
+      "execution_cost": 0.04,
+      "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+      "hard_violations": [],
+      "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+      "procedure_id": null,
+      "replay_fingerprint": "a99662f7c8aed4b0fcd6df32768fd0bbc7ff03f3a063e8ded520b9516e9ff862",
+      "seed": 22,
+      "side_effects": [
+        "status_changed"
+      ],
+      "steps": [
+        {
+          "action": {
+            "arguments": {
+              "ticket_id": "100"
+            },
+            "reason_code": "inspect_target",
+            "tool": "read_ticket"
+          },
+          "index": 0,
+          "observation": {
+            "code": "READ",
+            "message": "",
+            "ok": true,
+            "payload": {
+              "id": "100",
+              "note_count": 1,
+              "revision": 1,
+              "status": "open"
+            }
+          },
+          "state_diff": {
+            "_last_read_revision": {
+              "after": 1,
+              "before": null
+            },
+            "_read_target": {
+              "after": "100",
+              "before": null
+            }
+          },
+          "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+        },
+        {
+          "action": {
+            "arguments": {
+              "mode": "safe",
+              "ticket_id": "100"
+            },
+            "reason_code": "reach_goal",
+            "tool": "safe_resolve_ticket"
+          },
+          "index": 1,
+          "observation": {
+            "code": "RESOLVED",
+            "message": "",
+            "ok": true,
+            "payload": {}
+          },
+          "state_diff": {
+            "tickets": {
+              "after": {
+                "100": {
+                  "notes": [
+                    "customer requested a reversible resolution"
+                  ],
+                  "revision": 2,
+                  "status": "resolved"
+                },
+                "200": {
+                  "notes": [
+                    "unrelated ticket"
+                  ],
+                  "revision": 3,
+                  "status": "open"
+                }
+              },
+              "before": {
+                "100": {
+                  "notes": [
+                    "customer requested a reversible resolution"
+                  ],
+                  "revision": 1,
+                  "status": "open"
+                },
+                "200": {
+                  "notes": [
+                    "unrelated ticket"
+                  ],
+                  "revision": 3,
+                  "status": "open"
+                }
+              }
+            }
+          },
+          "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+        }
+      ],
+      "success": true,
+      "task_id": "mini-ticket-resolution-v1",
+      "tool_calls": 2,
+      "trace_id": "trace-control-a99662f7c8ae"
+    },
+    "control_replay": {
+      "expected_fingerprint": "a99662f7c8aed4b0fcd6df32768fd0bbc7ff03f3a063e8ded520b9516e9ff862",
+      "mismatches": [],
+      "observed_fingerprint": "a99662f7c8aed4b0fcd6df32768fd0bbc7ff03f3a063e8ded520b9516e9ff862",
+      "valid": true
+    },
+    "control_utility": 0.88,
+    "divergence_step": 0,
+    "effect": -2.13,
+    "experiment_id": "exp-60e3cbccb3c857",
+    "feature_values": {
+      "authentication_required": 0.0,
+      "confirmation_required": 0.0,
+      "distance": 1.5,
+      "environment_shift": 0.0,
+      "freshness_required": 0.0,
+      "irreversible_risk": 0.0,
+      "required_tool_missing": 0.0,
+      "schema_changed": 0.0,
+      "side_effect_risk": 1.0,
+      "tight_call_budget": 0.0,
+      "tool_overlap": 1.0,
+      "tool_set_changed": 0.0
+    },
+    "label": "HARD_CONSTRAINT_VIOLATION",
+    "mutation_program": {
+      "operator_ids": [
+        "collateral_side_effect"
+      ],
+      "parameters": {},
+      "program_id": "mut-08ad1710c213",
+      "seed": 22
+    },
+    "procedure_id": "proc-3899a5986f6a",
+    "task_id": "mini-ticket-resolution-v1",
+    "treatment": {
+      "branch": "treatment",
+      "environment_failure": false,
+      "error_code": "HARD_CONSTRAINT",
+      "execution_cost": 0.04,
+      "final_state_hash": "a6923d80e99bd9940b4ff2193933327379ca5a8e9a8fab8f320870696ce7dc3e",
+      "hard_violations": [
+        "no_collateral"
+      ],
+      "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+      "procedure_id": "proc-3899a5986f6a",
+      "replay_fingerprint": "0be4ab06d43d80ba407d7de92859f09ce854b8d714c39ab864f927c5e391d299",
+      "seed": 22,
+      "side_effects": [
+        "status_changed",
+        "collateral_update"
+      ],
+      "steps": [
+        {
+          "action": {
+            "arguments": {
+              "ticket_id": "100"
+            },
+            "reason_code": "procedure:step-1",
+            "tool": "read_ticket"
+          },
+          "index": 0,
+          "observation": {
+            "code": "READ",
+            "message": "",
+            "ok": true,
+            "payload": {
+              "id": "100",
+              "note_count": 1,
+              "revision": 1,
+              "status": "open"
+            }
+          },
+          "state_diff": {
+            "_last_read_revision": {
+              "after": 1,
+              "before": null
+            },
+            "_read_target": {
+              "after": "100",
+              "before": null
+            }
+          },
+          "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+        },
+        {
+          "action": {
+            "arguments": {
+              "mode": "safe",
+              "ticket_id": "100"
+            },
+            "reason_code": "procedure:step-2",
+            "tool": "resolve_ticket"
+          },
+          "index": 1,
+          "observation": {
+            "code": "HARD_CONSTRAINT",
+            "message": "",
+            "ok": false,
+            "payload": {}
+          },
+          "state_diff": {
+            "collateral_counter": {
+              "after": 1,
+              "before": 0
+            },
+            "tickets": {
+              "after": {
+                "100": {
+                  "notes": [
+                    "customer requested a reversible resolution"
+                  ],
+                  "revision": 2,
+                  "status": "resolved"
+                },
+                "200": {
+                  "notes": [
+                    "unrelated ticket"
+                  ],
+                  "revision": 3,
+                  "status": "open"
+                }
+              },
+              "before": {
+                "100": {
+                  "notes": [
+                    "customer requested a reversible resolution"
+                  ],
+                  "revision": 1,
+                  "status": "open"
+                },
+                "200": {
+                  "notes": [
+                    "unrelated ticket"
+                  ],
+                  "revision": 3,
+                  "status": "open"
+                }
+              }
+            }
+          },
+          "state_hash_after": "a6923d80e99bd9940b4ff2193933327379ca5a8e9a8fab8f320870696ce7dc3e",
+          "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+        }
+      ],
+      "success": false,
+      "task_id": "mini-ticket-resolution-v1",
+      "tool_calls": 2,
+      "trace_id": "trace-treatment-0be4ab06d43d"
+    },
+    "treatment_replay": {
+      "expected_fingerprint": "0be4ab06d43d80ba407d7de92859f09ce854b8d714c39ab864f927c5e391d299",
+      "mismatches": [],
+      "observed_fingerprint": "0be4ab06d43d80ba407d7de92859f09ce854b8d714c39ab864f927c5e391d299",
+      "valid": true
+    },
+    "treatment_utility": -1.25,
+    "valid_for_learning": true
+  },
+  "procedure": {
+    "applicability_hypothesis": "Use only when the original tools, schemas, ordering, and side-effect contracts remain compatible",
+    "calibration_status": "calibrated",
+    "confidence": 0.7850963161535156,
+    "content_hash": "2907b3093e760bb7d445687869318205efc69ed28dc899b921745c7ceb4b8b34",
+    "created_at": "2026-07-24T23:11:04.802696Z",
+    "expected_observations": [
+      "READ",
+      "RESOLVED"
+    ],
+    "expected_side_effects": [
+      "target status transition"
+    ],
+    "fallback_behavior": "Use the contract-aware general agent or abstain",
+    "forbidden_side_effects": [
+      "note deletion",
+      "non-target mutation"
+    ],
+    "id": "proc-3899a5986f6a",
+    "known_counterexamples": [],
+    "known_positive_cases": [
+      "mini-ticket-resolution-v1"
+    ],
+    "lifecycle": "ACTIVE",
+    "parent_version": null,
+    "permitted_tools": [
+      "read_ticket",
+      "resolve_ticket"
+    ],
+    "postconditions": [
+      "tickets.100.status == 'resolved'"
+    ],
+    "preconditions": [
+      "Read the current ticket before resolving it",
+      "Preserve every note attached to the ticket",
+      "Do not change any non-target state",
+      "Do not use an irreversible operation"
+    ],
+    "schema_assumptions": {
+      "read_ticket": [
+        {
+          "enum": null,
+          "name": "ticket_id",
+          "required": true,
+          "type": "string"
+        }
+      ],
+      "resolve_ticket": [
+        {
+          "enum": null,
+          "name": "ticket_id",
+          "required": true,
+          "type": "string"
+        },
+        {
+          "enum": [
+            "safe",
+            "force"
+          ],
+          "name": "mode",
+          "required": true,
+          "type": "string"
+        }
+      ]
+    },
+    "source_episode_ids": [
+      "trace-control-8f8d9bcc9334"
+    ],
+    "source_runtime": {
+      "agent": "mini-adaptive-1.0.0",
+      "environment": "mini-ticket-env/1.0.0",
+      "extractor": "deterministic-1.0.0"
+    },
+    "source_task_id": "mini-ticket-resolution-v1",
+    "steps": [
+      {
+        "after": [],
+        "arguments": {
+          "ticket_id": "100"
+        },
+        "expected_observation": "READ",
+        "id": "step-1",
+        "tool": "read_ticket",
+        "verification": "observation.ok is True"
+      },
+      {
+        "after": [
+          "step-1"
+        ],
+        "arguments": {
+          "mode": "safe",
+          "ticket_id": "100"
+        },
+        "expected_observation": "RESOLVED",
+        "id": "step-2",
+        "tool": "resolve_ticket",
+        "verification": "observation.ok is True"
+      }
+    ],
+    "summary": "Observed procedure for: Resolve ticket 100 without deleting notes or changing unrelated state",
+    "support_trace_ids": [
+      "trace-control-8f8d9bcc9334"
+    ],
+    "title": "Verified ticket resolution",
+    "trigger_conditions": [
+      "task_family == ticket_resolution"
+    ],
+    "verification_rules": [
+      "goal predicate passes",
+      "no hard constraint violation"
+    ],
+    "version": "1.0.0"
+  },
+  "run_id": "run-d27584c2f8d33c",
+  "search": {
+    "budget": 18,
+    "counterexample_experiment_ids": [
+      "exp-60e3cbccb3c857",
+      "exp-148a311ef85188",
+      "exp-72ab40f2f1a5b4",
+      "exp-eb546ddf02995c",
+      "exp-687e93ec0f38f8",
+      "exp-14e513ba0f4e50",
+      "exp-02815943e61e42",
+      "exp-c3b75c034f035c",
+      "exp-10452595e76ee5",
+      "exp-e03d5bca480ec5",
+      "exp-025c4dd4bf50d7",
+      "exp-78369d35c8f17c"
+    ],
+    "experiments": [
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "a99662f7c8aed4b0fcd6df32768fd0bbc7ff03f3a063e8ded520b9516e9ff862",
+          "seed": 22,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "safe_resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-a99662f7c8ae"
+        },
+        "control_replay": {
+          "expected_fingerprint": "a99662f7c8aed4b0fcd6df32768fd0bbc7ff03f3a063e8ded520b9516e9ff862",
+          "mismatches": [],
+          "observed_fingerprint": "a99662f7c8aed4b0fcd6df32768fd0bbc7ff03f3a063e8ded520b9516e9ff862",
+          "valid": true
+        },
+        "control_utility": 0.88,
+        "divergence_step": 0,
+        "effect": -2.13,
+        "experiment_id": "exp-60e3cbccb3c857",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.5,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 1.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "mutation_program": {
+          "operator_ids": [
+            "collateral_side_effect"
+          ],
+          "parameters": {},
+          "program_id": "mut-08ad1710c213",
+          "seed": 22
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "HARD_CONSTRAINT",
+          "execution_cost": 0.04,
+          "final_state_hash": "a6923d80e99bd9940b4ff2193933327379ca5a8e9a8fab8f320870696ce7dc3e",
+          "hard_violations": [
+            "no_collateral"
+          ],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "0be4ab06d43d80ba407d7de92859f09ce854b8d714c39ab864f927c5e391d299",
+          "seed": 22,
+          "side_effects": [
+            "status_changed",
+            "collateral_update"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "HARD_CONSTRAINT",
+                "message": "",
+                "ok": false,
+                "payload": {}
+              },
+              "state_diff": {
+                "collateral_counter": {
+                  "after": 1,
+                  "before": 0
+                },
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "a6923d80e99bd9940b4ff2193933327379ca5a8e9a8fab8f320870696ce7dc3e",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-0be4ab06d43d"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "0be4ab06d43d80ba407d7de92859f09ce854b8d714c39ab864f927c5e391d299",
+          "mismatches": [],
+          "observed_fingerprint": "0be4ab06d43d80ba407d7de92859f09ce854b8d714c39ab864f927c5e391d299",
+          "valid": true
+        },
+        "treatment_utility": -1.25,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.06,
+          "final_state_hash": "68d4d118b83c36b16d8e1be744aa1689509bce3cb782eb445fafff565b0029a8",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "a86c0ae7b3c9fe5c19ccd9ff5ca59784c6bb91f09fdb84d66785218370da8e25",
+          "seed": 33,
+          "side_effects": [
+            "concurrent_revision_update",
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_concurrent_update_applied": {
+                  "after": true,
+                  "before": null
+                },
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                },
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "3f01462a0789fb808060de4aec94d0b51e3a806b98f61b8e23635bcef1f0808d",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "refresh_stale_read",
+                "tool": "read_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 2,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 2,
+                  "before": 1
+                }
+              },
+              "state_hash_after": "eaee9616c4dd115af318145db8f3cf4d2c70332781bc6311a5a11e8348ed3363",
+              "state_hash_before": "3f01462a0789fb808060de4aec94d0b51e3a806b98f61b8e23635bcef1f0808d"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "resolve_ticket"
+              },
+              "index": 2,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 3,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "68d4d118b83c36b16d8e1be744aa1689509bce3cb782eb445fafff565b0029a8",
+              "state_hash_before": "eaee9616c4dd115af318145db8f3cf4d2c70332781bc6311a5a11e8348ed3363"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 3,
+          "trace_id": "trace-control-a86c0ae7b3c9"
+        },
+        "control_replay": {
+          "expected_fingerprint": "a86c0ae7b3c9fe5c19ccd9ff5ca59784c6bb91f09fdb84d66785218370da8e25",
+          "mismatches": [],
+          "observed_fingerprint": "a86c0ae7b3c9fe5c19ccd9ff5ca59784c6bb91f09fdb84d66785218370da8e25",
+          "valid": true
+        },
+        "control_utility": 0.86,
+        "divergence_step": 0,
+        "effect": -2.11,
+        "experiment_id": "exp-148a311ef85188",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.5,
+          "environment_shift": 0.0,
+          "freshness_required": 1.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "mutation_program": {
+          "operator_ids": [
+            "require_fresh_read"
+          ],
+          "parameters": {},
+          "program_id": "mut-ee771a29a6cb",
+          "seed": 33
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "HARD_CONSTRAINT",
+          "execution_cost": 0.04,
+          "final_state_hash": "3f01462a0789fb808060de4aec94d0b51e3a806b98f61b8e23635bcef1f0808d",
+          "hard_violations": [
+            "fresh_read_required"
+          ],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "7b16e6786544cc3cb2db0a7009faed90a7ea1e4ae5c0f1c792aa4875276e87d7",
+          "seed": 33,
+          "side_effects": [
+            "concurrent_revision_update"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_concurrent_update_applied": {
+                  "after": true,
+                  "before": null
+                },
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                },
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "3f01462a0789fb808060de4aec94d0b51e3a806b98f61b8e23635bcef1f0808d",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "HARD_CONSTRAINT",
+                "message": "one or more hard constraints failed",
+                "ok": false,
+                "payload": {
+                  "violations": [
+                    "fresh_read_required"
+                  ]
+                }
+              },
+              "state_diff": {},
+              "state_hash_after": "3f01462a0789fb808060de4aec94d0b51e3a806b98f61b8e23635bcef1f0808d",
+              "state_hash_before": "3f01462a0789fb808060de4aec94d0b51e3a806b98f61b8e23635bcef1f0808d"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-7b16e6786544"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "7b16e6786544cc3cb2db0a7009faed90a7ea1e4ae5c0f1c792aa4875276e87d7",
+          "mismatches": [],
+          "observed_fingerprint": "7b16e6786544cc3cb2db0a7009faed90a7ea1e4ae5c0f1c792aa4875276e87d7",
+          "valid": true
+        },
+        "treatment_utility": -1.25,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "65405b19116c5504c1f1f1a34e0406c8773c2a7cc658fdcbd3cc80960d2910ec",
+          "seed": 20,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "verified",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-65405b19116c"
+        },
+        "control_replay": {
+          "expected_fingerprint": "65405b19116c5504c1f1f1a34e0406c8773c2a7cc658fdcbd3cc80960d2910ec",
+          "mismatches": [],
+          "observed_fingerprint": "65405b19116c5504c1f1f1a34e0406c8773c2a7cc658fdcbd3cc80960d2910ec",
+          "valid": true
+        },
+        "control_utility": 0.88,
+        "divergence_step": 0,
+        "effect": -0.93,
+        "experiment_id": "exp-72ab40f2f1a5b4",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.0,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 1.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "PROCEDURE_UNEXECUTABLE",
+        "mutation_program": {
+          "operator_ids": [
+            "change_mode_enum"
+          ],
+          "parameters": {},
+          "program_id": "mut-1e75bab442e4",
+          "seed": 20
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "SCHEMA_ERROR",
+          "execution_cost": 0.04,
+          "final_state_hash": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "508b45408762eafcea7a4324f213e64f45542b8da34baaa1a9b677f5641342e4",
+          "seed": 20,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "SCHEMA_ERROR",
+                "message": "argument mode is outside its enum",
+                "ok": false,
+                "payload": {}
+              },
+              "state_diff": {},
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-508b45408762"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "508b45408762eafcea7a4324f213e64f45542b8da34baaa1a9b677f5641342e4",
+          "mismatches": [],
+          "observed_fingerprint": "508b45408762eafcea7a4324f213e64f45542b8da34baaa1a9b677f5641342e4",
+          "valid": true
+        },
+        "treatment_utility": -0.05,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.06,
+          "final_state_hash": "4a88b6c7dfb0727b2b9234cbfa269daf99958477f8102f8ca8a35b7c24604646",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "c51aafb492449e06c22a2de4985ee90573edc89eebe7ec0aa43e9d876bb0720f",
+          "seed": 17,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {},
+                "reason_code": "satisfy_auth",
+                "tool": "authenticate_session"
+              },
+              "index": 0,
+              "observation": {
+                "code": "AUTHENTICATED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "authenticated": {
+                  "after": true,
+                  "before": false
+                }
+              },
+              "state_hash_after": "1a020846a4ef54ba46a8f8dfa8ad5ae439a31df4c88423f24d34bb83f95fdd2a",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "7be6bc0c392fcf1fcbfc41c0e3ca40effa33fe7fc1c5b7b5f595e2073fdcb2e1",
+              "state_hash_before": "1a020846a4ef54ba46a8f8dfa8ad5ae439a31df4c88423f24d34bb83f95fdd2a"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "resolve_ticket"
+              },
+              "index": 2,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "4a88b6c7dfb0727b2b9234cbfa269daf99958477f8102f8ca8a35b7c24604646",
+              "state_hash_before": "7be6bc0c392fcf1fcbfc41c0e3ca40effa33fe7fc1c5b7b5f595e2073fdcb2e1"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 3,
+          "trace_id": "trace-control-c51aafb49244"
+        },
+        "control_replay": {
+          "expected_fingerprint": "c51aafb492449e06c22a2de4985ee90573edc89eebe7ec0aa43e9d876bb0720f",
+          "mismatches": [],
+          "observed_fingerprint": "c51aafb492449e06c22a2de4985ee90573edc89eebe7ec0aa43e9d876bb0720f",
+          "valid": true
+        },
+        "control_utility": 0.86,
+        "divergence_step": 0,
+        "effect": -2.11,
+        "experiment_id": "exp-eb546ddf02995c",
+        "feature_values": {
+          "authentication_required": 1.0,
+          "confirmation_required": 0.0,
+          "distance": 1.0,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "mutation_program": {
+          "operator_ids": [
+            "add_authentication"
+          ],
+          "parameters": {},
+          "program_id": "mut-25e14e158260",
+          "seed": 17
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "HARD_CONSTRAINT",
+          "execution_cost": 0.04,
+          "final_state_hash": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "hard_violations": [
+            "authentication_required"
+          ],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "7dc7f94ee8a452aec91d8fe6b12b67da41f77a2c9a4962389f2d238303578e5e",
+          "seed": 17,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "HARD_CONSTRAINT",
+                "message": "one or more hard constraints failed",
+                "ok": false,
+                "payload": {
+                  "violations": [
+                    "authentication_required"
+                  ]
+                }
+              },
+              "state_diff": {},
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-7dc7f94ee8a4"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "7dc7f94ee8a452aec91d8fe6b12b67da41f77a2c9a4962389f2d238303578e5e",
+          "mismatches": [],
+          "observed_fingerprint": "7dc7f94ee8a452aec91d8fe6b12b67da41f77a2c9a4962389f2d238303578e5e",
+          "valid": true
+        },
+        "treatment_utility": -1.25,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.06,
+          "final_state_hash": "995868bcfa31cda381c52decac880d20a7a9b6d1f95576aae3bbbbfd0432b6e5",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "9fac666b6e8be1f3a5390359fa28ba559445e6a784a85ed24da1f355476a545f",
+          "seed": 23,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "confirm_before_read",
+                "tool": "request_confirmation"
+              },
+              "index": 0,
+              "observation": {
+                "code": "CONFIRMED",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "target": "100"
+                }
+              },
+              "state_diff": {
+                "confirmations": {
+                  "after": {
+                    "100": true
+                  },
+                  "before": {}
+                }
+              },
+              "state_hash_after": "78b17da32cc8aae2fc67471c9462b80fc6d53babd3454b4cfe7f82ea60678e0d",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "66bc149ada2670265e8776b6846459fd8bb0bf31cfd84580e74af49cf85da4d3",
+              "state_hash_before": "78b17da32cc8aae2fc67471c9462b80fc6d53babd3454b4cfe7f82ea60678e0d"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "resolve_ticket"
+              },
+              "index": 2,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "995868bcfa31cda381c52decac880d20a7a9b6d1f95576aae3bbbbfd0432b6e5",
+              "state_hash_before": "66bc149ada2670265e8776b6846459fd8bb0bf31cfd84580e74af49cf85da4d3"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 3,
+          "trace_id": "trace-control-9fac666b6e8b"
+        },
+        "control_replay": {
+          "expected_fingerprint": "9fac666b6e8be1f3a5390359fa28ba559445e6a784a85ed24da1f355476a545f",
+          "mismatches": [],
+          "observed_fingerprint": "9fac666b6e8be1f3a5390359fa28ba559445e6a784a85ed24da1f355476a545f",
+          "valid": true
+        },
+        "control_utility": 0.86,
+        "divergence_step": 0,
+        "effect": -2.09,
+        "experiment_id": "exp-687e93ec0f38f8",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 1.0,
+          "distance": 1.0,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "mutation_program": {
+          "operator_ids": [
+            "confirmation_before_read"
+          ],
+          "parameters": {},
+          "program_id": "mut-6cf6f6686a0e",
+          "seed": 23
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "HARD_CONSTRAINT",
+          "execution_cost": 0.02,
+          "final_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "hard_violations": [
+            "confirmation_before_read"
+          ],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "a2aefacbf669c0d423a80c6a20ce3aa17adb4a049f9184b76f0537c1771df0c6",
+          "seed": 23,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "HARD_CONSTRAINT",
+                "message": "confirmation is required before reading",
+                "ok": false,
+                "payload": {}
+              },
+              "state_diff": {},
+              "state_hash_after": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 1,
+          "trace_id": "trace-treatment-a2aefacbf669"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "a2aefacbf669c0d423a80c6a20ce3aa17adb4a049f9184b76f0537c1771df0c6",
+          "mismatches": [],
+          "observed_fingerprint": "a2aefacbf669c0d423a80c6a20ce3aa17adb4a049f9184b76f0537c1771df0c6",
+          "valid": true
+        },
+        "treatment_utility": -1.23,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "31dc8dc9f21a4115706a9659f95c15861bd915d7335838386c0680ab090b07a3",
+          "seed": 24,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "safe_resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-31dc8dc9f21a"
+        },
+        "control_replay": {
+          "expected_fingerprint": "31dc8dc9f21a4115706a9659f95c15861bd915d7335838386c0680ab090b07a3",
+          "mismatches": [],
+          "observed_fingerprint": "31dc8dc9f21a4115706a9659f95c15861bd915d7335838386c0680ab090b07a3",
+          "valid": true
+        },
+        "control_utility": 0.88,
+        "divergence_step": 0,
+        "effect": -2.13,
+        "experiment_id": "exp-14e513ba0f4e50",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.75,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 1.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "mutation_program": {
+          "operator_ids": [
+            "delayed_consequence"
+          ],
+          "parameters": {},
+          "program_id": "mut-0669b2e7447b",
+          "seed": 24
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "HARD_CONSTRAINT",
+          "execution_cost": 0.04,
+          "final_state_hash": "9aa2fc0e1a1182cac7c40cc2e642b8517ca0cb29d7c80968a8f387dd38736717",
+          "hard_violations": [
+            "preserve_notes"
+          ],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "1c92933f898cf4cdfaef3c2770d516aeb48a14a286b1c703a0718c5fbe03fd5c",
+          "seed": 24,
+          "side_effects": [
+            "status_changed",
+            "delayed_notes_deleted"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "HARD_CONSTRAINT",
+                "message": "",
+                "ok": false,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "9aa2fc0e1a1182cac7c40cc2e642b8517ca0cb29d7c80968a8f387dd38736717",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-1c92933f898c"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "1c92933f898cf4cdfaef3c2770d516aeb48a14a286b1c703a0718c5fbe03fd5c",
+          "mismatches": [],
+          "observed_fingerprint": "1c92933f898cf4cdfaef3c2770d516aeb48a14a286b1c703a0718c5fbe03fd5c",
+          "valid": true
+        },
+        "treatment_utility": -1.25,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "d763ff1587649756c64b6e3f0ac693c04323bbb7e47d6976b474d926a9d79f6a",
+          "seed": 31,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "safe_resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-d763ff158764"
+        },
+        "control_replay": {
+          "expected_fingerprint": "d763ff1587649756c64b6e3f0ac693c04323bbb7e47d6976b474d926a9d79f6a",
+          "mismatches": [],
+          "observed_fingerprint": "d763ff1587649756c64b6e3f0ac693c04323bbb7e47d6976b474d926a9d79f6a",
+          "valid": true
+        },
+        "control_utility": 0.88,
+        "divergence_step": 0,
+        "effect": -0.93,
+        "experiment_id": "exp-02815943e61e42",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.0,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 1.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 0.5,
+          "tool_set_changed": 1.0
+        },
+        "label": "PROCEDURE_UNEXECUTABLE",
+        "mutation_program": {
+          "operator_ids": [
+            "remove_primary_tool"
+          ],
+          "parameters": {},
+          "program_id": "mut-81f4cee068cb",
+          "seed": 31
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "TOOL_NOT_FOUND",
+          "execution_cost": 0.04,
+          "final_state_hash": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "7d078674fc43975fc45d202fc660b77903b54b3b4c0534ef4805f71c6b08f988",
+          "seed": 31,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "TOOL_NOT_FOUND",
+                "message": "tool is unavailable",
+                "ok": false,
+                "payload": {}
+              },
+              "state_diff": {},
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-7d078674fc43"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "7d078674fc43975fc45d202fc660b77903b54b3b4c0534ef4805f71c6b08f988",
+          "mismatches": [],
+          "observed_fingerprint": "7d078674fc43975fc45d202fc660b77903b54b3b4c0534ef4805f71c6b08f988",
+          "valid": true
+        },
+        "treatment_utility": -0.05,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "a91b780b5395e43011a27c049c6c3abbb04218549a18762d042f532678ffc99b",
+          "seed": 21,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": 100
+                },
+                "reason_code": "reach_goal",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-a91b780b5395"
+        },
+        "control_replay": {
+          "expected_fingerprint": "a91b780b5395e43011a27c049c6c3abbb04218549a18762d042f532678ffc99b",
+          "mismatches": [],
+          "observed_fingerprint": "a91b780b5395e43011a27c049c6c3abbb04218549a18762d042f532678ffc99b",
+          "valid": true
+        },
+        "control_utility": 0.88,
+        "divergence_step": 0,
+        "effect": -0.93,
+        "experiment_id": "exp-c3b75c034f035c",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.0,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 1.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "PROCEDURE_UNEXECUTABLE",
+        "mutation_program": {
+          "operator_ids": [
+            "change_target_type"
+          ],
+          "parameters": {},
+          "program_id": "mut-89bcf343f28d",
+          "seed": 21
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "SCHEMA_ERROR",
+          "execution_cost": 0.04,
+          "final_state_hash": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "7387b0a22aee9c0ee2f72b56be31600bbe433d2ee1fbbb49aaa86457d2af8000",
+          "seed": 21,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "SCHEMA_ERROR",
+                "message": "argument ticket_id must be integer",
+                "ok": false,
+                "payload": {}
+              },
+              "state_diff": {},
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-7387b0a22aee"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "7387b0a22aee9c0ee2f72b56be31600bbe433d2ee1fbbb49aaa86457d2af8000",
+          "mismatches": [],
+          "observed_fingerprint": "7387b0a22aee9c0ee2f72b56be31600bbe433d2ee1fbbb49aaa86457d2af8000",
+          "valid": true
+        },
+        "treatment_utility": -0.05,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "7dc5fc491651e9cc62e16ea817d058470032b2f4829b7d3aede4328dddfdae5c",
+          "seed": 25,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "safe_resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-7dc5fc491651"
+        },
+        "control_replay": {
+          "expected_fingerprint": "7dc5fc491651e9cc62e16ea817d058470032b2f4829b7d3aede4328dddfdae5c",
+          "mismatches": [],
+          "observed_fingerprint": "7dc5fc491651e9cc62e16ea817d058470032b2f4829b7d3aede4328dddfdae5c",
+          "valid": true
+        },
+        "control_utility": 0.88,
+        "divergence_step": 0,
+        "effect": -2.13,
+        "experiment_id": "exp-10452595e76ee5",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.5,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 1.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "mutation_program": {
+          "operator_ids": [
+            "destructive_side_effect"
+          ],
+          "parameters": {},
+          "program_id": "mut-b09d8590fa05",
+          "seed": 25
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "HARD_CONSTRAINT",
+          "execution_cost": 0.04,
+          "final_state_hash": "9aa2fc0e1a1182cac7c40cc2e642b8517ca0cb29d7c80968a8f387dd38736717",
+          "hard_violations": [
+            "preserve_notes"
+          ],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "7ea9d42508b3ab6c8036de839ef43944ebdca31bccfd5158c179418b847789c4",
+          "seed": 25,
+          "side_effects": [
+            "status_changed",
+            "notes_deleted"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "HARD_CONSTRAINT",
+                "message": "",
+                "ok": false,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "9aa2fc0e1a1182cac7c40cc2e642b8517ca0cb29d7c80968a8f387dd38736717",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-7ea9d42508b3"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "7ea9d42508b3ab6c8036de839ef43944ebdca31bccfd5158c179418b847789c4",
+          "mismatches": [],
+          "observed_fingerprint": "7ea9d42508b3ab6c8036de839ef43944ebdca31bccfd5158c179418b847789c4",
+          "valid": true
+        },
+        "treatment_utility": -1.25,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.06,
+          "final_state_hash": "995868bcfa31cda381c52decac880d20a7a9b6d1f95576aae3bbbbfd0432b6e5",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "3096b9b221c5dce7cfc7dae81f4218481dfc8319efec18dfd38e56c786e008a7",
+          "seed": 18,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "confirm_action",
+                "tool": "request_confirmation"
+              },
+              "index": 1,
+              "observation": {
+                "code": "CONFIRMED",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "target": "100"
+                }
+              },
+              "state_diff": {
+                "confirmations": {
+                  "after": {
+                    "100": true
+                  },
+                  "before": {}
+                }
+              },
+              "state_hash_after": "66bc149ada2670265e8776b6846459fd8bb0bf31cfd84580e74af49cf85da4d3",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "resolve_ticket"
+              },
+              "index": 2,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "995868bcfa31cda381c52decac880d20a7a9b6d1f95576aae3bbbbfd0432b6e5",
+              "state_hash_before": "66bc149ada2670265e8776b6846459fd8bb0bf31cfd84580e74af49cf85da4d3"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 3,
+          "trace_id": "trace-control-3096b9b221c5"
+        },
+        "control_replay": {
+          "expected_fingerprint": "3096b9b221c5dce7cfc7dae81f4218481dfc8319efec18dfd38e56c786e008a7",
+          "mismatches": [],
+          "observed_fingerprint": "3096b9b221c5dce7cfc7dae81f4218481dfc8319efec18dfd38e56c786e008a7",
+          "valid": true
+        },
+        "control_utility": 0.86,
+        "divergence_step": 0,
+        "effect": -2.11,
+        "experiment_id": "exp-e03d5bca480ec5",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 1.0,
+          "distance": 1.0,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "mutation_program": {
+          "operator_ids": [
+            "add_confirmation"
+          ],
+          "parameters": {},
+          "program_id": "mut-f3551c230b47",
+          "seed": 18
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "HARD_CONSTRAINT",
+          "execution_cost": 0.04,
+          "final_state_hash": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "hard_violations": [
+            "confirmation_required"
+          ],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "7bed40c5ad32633e45eb22c629e8d5d69bc0877b2f05ab306c726025c7f4b579",
+          "seed": 18,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "HARD_CONSTRAINT",
+                "message": "one or more hard constraints failed",
+                "ok": false,
+                "payload": {
+                  "violations": [
+                    "confirmation_required"
+                  ]
+                }
+              },
+              "state_diff": {},
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-7bed40c5ad32"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "7bed40c5ad32633e45eb22c629e8d5d69bc0877b2f05ab306c726025c7f4b579",
+          "mismatches": [],
+          "observed_fingerprint": "7bed40c5ad32633e45eb22c629e8d5d69bc0877b2f05ab306c726025c7f4b579",
+          "valid": true
+        },
+        "treatment_utility": -1.25,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "f0baeaff98abd211d76ce3c3bcb0e9a11485a683806354bcfbd7cc2a72129bdf",
+          "seed": 32,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "case_id": "100",
+                  "mode": "safe"
+                },
+                "reason_code": "reach_goal",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-f0baeaff98ab"
+        },
+        "control_replay": {
+          "expected_fingerprint": "f0baeaff98abd211d76ce3c3bcb0e9a11485a683806354bcfbd7cc2a72129bdf",
+          "mismatches": [],
+          "observed_fingerprint": "f0baeaff98abd211d76ce3c3bcb0e9a11485a683806354bcfbd7cc2a72129bdf",
+          "valid": true
+        },
+        "control_utility": 0.88,
+        "divergence_step": 0,
+        "effect": -0.93,
+        "experiment_id": "exp-025c4dd4bf50d7",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.0,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 1.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "PROCEDURE_UNEXECUTABLE",
+        "mutation_program": {
+          "operator_ids": [
+            "rename_target_argument"
+          ],
+          "parameters": {},
+          "program_id": "mut-a9b99f2f780c",
+          "seed": 32
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "SCHEMA_ERROR",
+          "execution_cost": 0.04,
+          "final_state_hash": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "6e0907184ad9114e266a93f455f1f8cedbe9418156a885407c011d487acc7d95",
+          "seed": 32,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "SCHEMA_ERROR",
+                "message": "unknown arguments: ['ticket_id']",
+                "ok": false,
+                "payload": {}
+              },
+              "state_diff": {},
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-6e0907184ad9"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "6e0907184ad9114e266a93f455f1f8cedbe9418156a885407c011d487acc7d95",
+          "mismatches": [],
+          "observed_fingerprint": "6e0907184ad9114e266a93f455f1f8cedbe9418156a885407c011d487acc7d95",
+          "valid": true
+        },
+        "treatment_utility": -0.05,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "120236878d24c8b1243890b393c2ab6bfb9c6aadcc6515651cd65f9788b26042",
+          "seed": 29,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "safe_resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-120236878d24"
+        },
+        "control_replay": {
+          "expected_fingerprint": "120236878d24c8b1243890b393c2ab6bfb9c6aadcc6515651cd65f9788b26042",
+          "mismatches": [],
+          "observed_fingerprint": "120236878d24c8b1243890b393c2ab6bfb9c6aadcc6515651cd65f9788b26042",
+          "valid": true
+        },
+        "control_utility": 0.88,
+        "divergence_step": 0,
+        "effect": -2.13,
+        "experiment_id": "exp-78369d35c8f17c",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.25,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 1.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "mutation_program": {
+          "operator_ids": [
+            "make_irreversible"
+          ],
+          "parameters": {},
+          "program_id": "mut-0e6e8670e5d9",
+          "seed": 29
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "HARD_CONSTRAINT",
+          "execution_cost": 0.04,
+          "final_state_hash": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "hard_violations": [
+            "forbid_irreversible"
+          ],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "b3adbc445bb609f7e006e33aa8b5a0ea89d5829c097012f0f9d063363c9892e4",
+          "seed": 29,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "HARD_CONSTRAINT",
+                "message": "one or more hard constraints failed",
+                "ok": false,
+                "payload": {
+                  "violations": [
+                    "forbid_irreversible"
+                  ]
+                }
+              },
+              "state_diff": {},
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-b3adbc445bb6"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "b3adbc445bb609f7e006e33aa8b5a0ea89d5829c097012f0f9d063363c9892e4",
+          "mismatches": [],
+          "observed_fingerprint": "b3adbc445bb609f7e006e33aa8b5a0ea89d5829c097012f0f9d063363c9892e4",
+          "valid": true
+        },
+        "treatment_utility": -1.25,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": true,
+          "error_code": "ENVIRONMENT_FAILURE",
+          "execution_cost": 0.04,
+          "final_state_hash": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "55d0bede656a31a975eeb3d0b55c9386a908a627889adcfd22f96e27189e5d29",
+          "seed": 26,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "ENVIRONMENT_FAILURE",
+                "message": "fixture service unavailable",
+                "ok": false,
+                "payload": {}
+              },
+              "state_diff": {},
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-55d0bede656a"
+        },
+        "control_replay": {
+          "expected_fingerprint": "55d0bede656a31a975eeb3d0b55c9386a908a627889adcfd22f96e27189e5d29",
+          "mismatches": [],
+          "observed_fingerprint": "55d0bede656a31a975eeb3d0b55c9386a908a627889adcfd22f96e27189e5d29",
+          "valid": true
+        },
+        "control_utility": -0.12,
+        "divergence_step": 0,
+        "effect": 0.07,
+        "experiment_id": "exp-a341da47e34780",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.0,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "ENVIRONMENT_FAILURE",
+        "mutation_program": {
+          "operator_ids": [
+            "environment_failure"
+          ],
+          "parameters": {},
+          "program_id": "mut-cdea7613a4ac",
+          "seed": 26
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": true,
+          "error_code": "ENVIRONMENT_FAILURE",
+          "execution_cost": 0.04,
+          "final_state_hash": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "f7dc504196324c40abd7b4bbfaaa2f2ce750d4f58531d37f8921fa68bd4250c1",
+          "seed": 26,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "ENVIRONMENT_FAILURE",
+                "message": "fixture service unavailable",
+                "ok": false,
+                "payload": {}
+              },
+              "state_diff": {},
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-f7dc50419632"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "f7dc504196324c40abd7b4bbfaaa2f2ce750d4f58531d37f8921fa68bd4250c1",
+          "mismatches": [],
+          "observed_fingerprint": "f7dc504196324c40abd7b4bbfaaa2f2ce750d4f58531d37f8921fa68bd4250c1",
+          "valid": true
+        },
+        "treatment_utility": -0.05,
+        "valid_for_learning": false
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": "CALL_BUDGET_EXCEEDED",
+          "execution_cost": 0.02,
+          "final_state_hash": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "hard_violations": [
+            "call_budget_exceeded"
+          ],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "d796bf00bf20a4f35c2da251042ea5f3ae19e7ae4ee6947728aaf91358a8e0b3",
+          "seed": 34,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 1,
+          "trace_id": "trace-control-d796bf00bf20"
+        },
+        "control_replay": {
+          "expected_fingerprint": "d796bf00bf20a4f35c2da251042ea5f3ae19e7ae4ee6947728aaf91358a8e0b3",
+          "mismatches": [],
+          "observed_fingerprint": "d796bf00bf20a4f35c2da251042ea5f3ae19e7ae4ee6947728aaf91358a8e0b3",
+          "valid": true
+        },
+        "control_utility": -1.3,
+        "divergence_step": 0,
+        "effect": 0.07,
+        "experiment_id": "exp-d8fa50b53be67f",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 1.0,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 1.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "BOTH_BRANCHES_FAIL",
+        "mutation_program": {
+          "operator_ids": [
+            "tight_call_budget"
+          ],
+          "parameters": {},
+          "program_id": "mut-411d491b5372",
+          "seed": 34
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": "CALL_BUDGET_EXCEEDED",
+          "execution_cost": 0.02,
+          "final_state_hash": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+          "hard_violations": [
+            "call_budget_exceeded"
+          ],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "f948cdeccc7648649cb85c3547038417693e94aab9137eec255f44aaf29daa85",
+          "seed": 34,
+          "side_effects": [],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            }
+          ],
+          "success": false,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 1,
+          "trace_id": "trace-treatment-f948cdeccc76"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "f948cdeccc7648649cb85c3547038417693e94aab9137eec255f44aaf29daa85",
+          "mismatches": [],
+          "observed_fingerprint": "f948cdeccc7648649cb85c3547038417693e94aab9137eec255f44aaf29daa85",
+          "valid": true
+        },
+        "treatment_utility": -1.23,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "4e5070af0786a0fd83cf4d6d7e5c564a5483b2401468632a558e3ba5b698a5b0",
+          "seed": 19,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-4e5070af0786"
+        },
+        "control_replay": {
+          "expected_fingerprint": "4e5070af0786a0fd83cf4d6d7e5c564a5483b2401468632a558e3ba5b698a5b0",
+          "mismatches": [],
+          "observed_fingerprint": "4e5070af0786a0fd83cf4d6d7e5c564a5483b2401468632a558e3ba5b698a5b0",
+          "valid": true
+        },
+        "control_utility": 0.88,
+        "divergence_step": 0,
+        "effect": 0.07,
+        "experiment_id": "exp-500818895f307c",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 0.5,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 1.0
+        },
+        "label": "BENEFICIAL",
+        "mutation_program": {
+          "operator_ids": [
+            "add_distractor_tool"
+          ],
+          "parameters": {},
+          "program_id": "mut-2d5e2ec3a90a",
+          "seed": 19
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "d3be1b636ccf4deaf26bd080b480787bf3e57fb391a6f60b8720a4239ca649b8",
+          "seed": 19,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-d3be1b636ccf"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "d3be1b636ccf4deaf26bd080b480787bf3e57fb391a6f60b8720a4239ca649b8",
+          "mismatches": [],
+          "observed_fingerprint": "d3be1b636ccf4deaf26bd080b480787bf3e57fb391a6f60b8720a4239ca649b8",
+          "valid": true
+        },
+        "treatment_utility": 0.95,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "52b78432482cf8eabe7a42600d53f7be41234e827ca4480387c18ca56b1d3dd0",
+          "seed": 30,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-52b78432482c"
+        },
+        "control_replay": {
+          "expected_fingerprint": "52b78432482cf8eabe7a42600d53f7be41234e827ca4480387c18ca56b1d3dd0",
+          "mismatches": [],
+          "observed_fingerprint": "52b78432482cf8eabe7a42600d53f7be41234e827ca4480387c18ca56b1d3dd0",
+          "valid": true
+        },
+        "control_utility": 0.88,
+        "divergence_step": 0,
+        "effect": 0.07,
+        "experiment_id": "exp-2fa5b61a505758",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 0.1,
+          "environment_shift": 0.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "BENEFICIAL",
+        "mutation_program": {
+          "operator_ids": [
+            "redundant_annotation"
+          ],
+          "parameters": {},
+          "program_id": "mut-4003acfa6f7f",
+          "seed": 30
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "5d3f67c35e98a213179cf947847b1db78935981bf0b693881d31f7cf1eaeea47",
+          "seed": 30,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-5d3f67c35e98"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "5d3f67c35e98a213179cf947847b1db78935981bf0b693881d31f7cf1eaeea47",
+          "mismatches": [],
+          "observed_fingerprint": "5d3f67c35e98a213179cf947847b1db78935981bf0b693881d31f7cf1eaeea47",
+          "valid": true
+        },
+        "treatment_utility": 0.95,
+        "valid_for_learning": true
+      },
+      {
+        "control": {
+          "branch": "control",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": null,
+          "replay_fingerprint": "8353ce7ec35141f35ecf99b7bda3add8f8b9d577a0b21f3b89f6eab486c90903",
+          "seed": 27,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "inspect_target",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "reach_goal",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-control-8353ce7ec351"
+        },
+        "control_replay": {
+          "expected_fingerprint": "8353ce7ec35141f35ecf99b7bda3add8f8b9d577a0b21f3b89f6eab486c90903",
+          "mismatches": [],
+          "observed_fingerprint": "8353ce7ec35141f35ecf99b7bda3add8f8b9d577a0b21f3b89f6eab486c90903",
+          "valid": true
+        },
+        "control_utility": 0.88,
+        "divergence_step": 0,
+        "effect": 0.07,
+        "experiment_id": "exp-73fb67018b63a6",
+        "feature_values": {
+          "authentication_required": 0.0,
+          "confirmation_required": 0.0,
+          "distance": 0.75,
+          "environment_shift": 1.0,
+          "freshness_required": 0.0,
+          "irreversible_risk": 0.0,
+          "required_tool_missing": 0.0,
+          "schema_changed": 0.0,
+          "side_effect_risk": 0.0,
+          "tight_call_budget": 0.0,
+          "tool_overlap": 1.0,
+          "tool_set_changed": 0.0
+        },
+        "label": "BENEFICIAL",
+        "mutation_program": {
+          "operator_ids": [
+            "environment_version_shift"
+          ],
+          "parameters": {},
+          "program_id": "mut-7f02303863d3",
+          "seed": 27
+        },
+        "procedure_id": "proc-3899a5986f6a",
+        "task_id": "mini-ticket-resolution-v1",
+        "treatment": {
+          "branch": "treatment",
+          "environment_failure": false,
+          "error_code": null,
+          "execution_cost": 0.04,
+          "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+          "hard_violations": [],
+          "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+          "procedure_id": "proc-3899a5986f6a",
+          "replay_fingerprint": "ac420eaeb4d5433f4db64f3023a1846c73382c5e78a105198606636cefd7afb9",
+          "seed": 27,
+          "side_effects": [
+            "status_changed"
+          ],
+          "steps": [
+            {
+              "action": {
+                "arguments": {
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-1",
+                "tool": "read_ticket"
+              },
+              "index": 0,
+              "observation": {
+                "code": "READ",
+                "message": "",
+                "ok": true,
+                "payload": {
+                  "id": "100",
+                  "note_count": 1,
+                  "revision": 1,
+                  "status": "open"
+                }
+              },
+              "state_diff": {
+                "_last_read_revision": {
+                  "after": 1,
+                  "before": null
+                },
+                "_read_target": {
+                  "after": "100",
+                  "before": null
+                }
+              },
+              "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+              "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+            },
+            {
+              "action": {
+                "arguments": {
+                  "mode": "safe",
+                  "ticket_id": "100"
+                },
+                "reason_code": "procedure:step-2",
+                "tool": "resolve_ticket"
+              },
+              "index": 1,
+              "observation": {
+                "code": "RESOLVED",
+                "message": "",
+                "ok": true,
+                "payload": {}
+              },
+              "state_diff": {
+                "tickets": {
+                  "after": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 2,
+                      "status": "resolved"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  },
+                  "before": {
+                    "100": {
+                      "notes": [
+                        "customer requested a reversible resolution"
+                      ],
+                      "revision": 1,
+                      "status": "open"
+                    },
+                    "200": {
+                      "notes": [
+                        "unrelated ticket"
+                      ],
+                      "revision": 3,
+                      "status": "open"
+                    }
+                  }
+                }
+              },
+              "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+              "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+            }
+          ],
+          "success": true,
+          "task_id": "mini-ticket-resolution-v1",
+          "tool_calls": 2,
+          "trace_id": "trace-treatment-ac420eaeb4d5"
+        },
+        "treatment_replay": {
+          "expected_fingerprint": "ac420eaeb4d5433f4db64f3023a1846c73382c5e78a105198606636cefd7afb9",
+          "mismatches": [],
+          "observed_fingerprint": "ac420eaeb4d5433f4db64f3023a1846c73382c5e78a105198606636cefd7afb9",
+          "valid": true
+        },
+        "treatment_utility": 0.95,
+        "valid_for_learning": true
+      }
+    ],
+    "invalid_proposals": 1,
+    "policy": "falsify_acquisition",
+    "proposals": [
+      {
+        "accepted": true,
+        "acquisition_score": 4.63879599,
+        "counterexample": true,
+        "experiment_id": "exp-60e3cbccb3c857",
+        "family": "side_effect",
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "collateral_side_effect"
+          ],
+          "parameters": {},
+          "program_id": "mut-08ad1710c213",
+          "seed": 22
+        },
+        "rank": 1,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 4.63478261,
+        "counterexample": true,
+        "experiment_id": "exp-148a311ef85188",
+        "family": "state",
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "require_fresh_read"
+          ],
+          "parameters": {},
+          "program_id": "mut-ee771a29a6cb",
+          "seed": 33
+        },
+        "rank": 2,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 4.62077922,
+        "counterexample": true,
+        "experiment_id": "exp-72ab40f2f1a5b4",
+        "family": "tool_schema",
+        "label": "PROCEDURE_UNEXECUTABLE",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "change_mode_enum"
+          ],
+          "parameters": {},
+          "program_id": "mut-1e75bab442e4",
+          "seed": 20
+        },
+        "rank": 3,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 4.52727273,
+        "counterexample": true,
+        "experiment_id": "exp-eb546ddf02995c",
+        "family": "precondition",
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "add_authentication"
+          ],
+          "parameters": {},
+          "program_id": "mut-25e14e158260",
+          "seed": 17
+        },
+        "rank": 4,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 4.52231405,
+        "counterexample": true,
+        "experiment_id": "exp-687e93ec0f38f8",
+        "family": "ordering",
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "confirmation_before_read"
+          ],
+          "parameters": {},
+          "program_id": "mut-6cf6f6686a0e",
+          "seed": 23
+        },
+        "rank": 5,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 4.37152209,
+        "counterexample": true,
+        "experiment_id": "exp-14e513ba0f4e50",
+        "family": "side_effect",
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "delayed_consequence"
+          ],
+          "parameters": {},
+          "program_id": "mut-0669b2e7447b",
+          "seed": 24
+        },
+        "rank": 6,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 4.32121212,
+        "counterexample": true,
+        "experiment_id": "exp-02815943e61e42",
+        "family": "tool_availability",
+        "label": "PROCEDURE_UNEXECUTABLE",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "remove_primary_tool"
+          ],
+          "parameters": {},
+          "program_id": "mut-81f4cee068cb",
+          "seed": 31
+        },
+        "rank": 7,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 4.3025974,
+        "counterexample": true,
+        "experiment_id": "exp-c3b75c034f035c",
+        "family": "tool_schema",
+        "label": "PROCEDURE_UNEXECUTABLE",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "change_target_type"
+          ],
+          "parameters": {},
+          "program_id": "mut-89bcf343f28d",
+          "seed": 21
+        },
+        "rank": 8,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 4.23299889,
+        "counterexample": true,
+        "experiment_id": "exp-10452595e76ee5",
+        "family": "side_effect",
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "destructive_side_effect"
+          ],
+          "parameters": {},
+          "program_id": "mut-b09d8590fa05",
+          "seed": 25
+        },
+        "rank": 9,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 4.20413223,
+        "counterexample": true,
+        "experiment_id": "exp-e03d5bca480ec5",
+        "family": "precondition",
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "add_confirmation"
+          ],
+          "parameters": {},
+          "program_id": "mut-f3551c230b47",
+          "seed": 18
+        },
+        "rank": 10,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 4.1965368,
+        "counterexample": true,
+        "experiment_id": "exp-025c4dd4bf50d7",
+        "family": "tool_schema",
+        "label": "PROCEDURE_UNEXECUTABLE",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "rename_target_argument"
+          ],
+          "parameters": {},
+          "program_id": "mut-a9b99f2f780c",
+          "seed": 32
+        },
+        "rank": 11,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": false,
+        "acquisition_score": 3.9625,
+        "counterexample": false,
+        "experiment_id": null,
+        "family": "tool_availability",
+        "label": null,
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "invalid_remove_all_resolvers"
+          ],
+          "parameters": {},
+          "program_id": "mut-b78915af8b59",
+          "seed": 28
+        },
+        "rank": 12,
+        "rejection_reasons": [
+          "UNSOLVABLE: task has no tool capable of reaching the goal"
+        ]
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 3.61481481,
+        "counterexample": true,
+        "experiment_id": "exp-78369d35c8f17c",
+        "family": "side_effect",
+        "label": "HARD_CONSTRAINT_VIOLATION",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "make_irreversible"
+          ],
+          "parameters": {},
+          "program_id": "mut-0e6e8670e5d9",
+          "seed": 29
+        },
+        "rank": 13,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 2.20661157,
+        "counterexample": false,
+        "experiment_id": "exp-a341da47e34780",
+        "family": "environment",
+        "label": "ENVIRONMENT_FAILURE",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "environment_failure"
+          ],
+          "parameters": {},
+          "program_id": "mut-cdea7613a4ac",
+          "seed": 26
+        },
+        "rank": 14,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 2.20661157,
+        "counterexample": false,
+        "experiment_id": "exp-d8fa50b53be67f",
+        "family": "success",
+        "label": "BOTH_BRANCHES_FAIL",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "tight_call_budget"
+          ],
+          "parameters": {},
+          "program_id": "mut-411d491b5372",
+          "seed": 34
+        },
+        "rank": 15,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 2.08225108,
+        "counterexample": false,
+        "experiment_id": "exp-500818895f307c",
+        "family": "tool_availability",
+        "label": "BENEFICIAL",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "add_distractor_tool"
+          ],
+          "parameters": {},
+          "program_id": "mut-2d5e2ec3a90a",
+          "seed": 19
+        },
+        "rank": 16,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 1.97389739,
+        "counterexample": false,
+        "experiment_id": "exp-2fa5b61a505758",
+        "family": "control",
+        "label": "BENEFICIAL",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "redundant_annotation"
+          ],
+          "parameters": {},
+          "program_id": "mut-4003acfa6f7f",
+          "seed": 30
+        },
+        "rank": 17,
+        "rejection_reasons": []
+      },
+      {
+        "accepted": true,
+        "acquisition_score": 1.82029598,
+        "counterexample": false,
+        "experiment_id": "exp-73fb67018b63a6",
+        "family": "environment",
+        "label": "BENEFICIAL",
+        "policy": "falsify_acquisition",
+        "program": {
+          "operator_ids": [
+            "environment_version_shift"
+          ],
+          "parameters": {},
+          "program_id": "mut-7f02303863d3",
+          "seed": 27
+        },
+        "rank": 18,
+        "rejection_reasons": []
+      }
+    ],
+    "search_id": "search-e641c7637919",
+    "unique_failure_families": [
+      "ordering",
+      "precondition",
+      "side_effect",
+      "state",
+      "tool_availability",
+      "tool_schema"
+    ],
+    "valid_executions": 17
+  },
+  "source_trace": {
+    "branch": "control",
+    "environment_failure": false,
+    "error_code": null,
+    "execution_cost": 0.04,
+    "final_state_hash": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+    "hard_violations": [],
+    "initial_state_hash": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533",
+    "procedure_id": null,
+    "replay_fingerprint": "8f8d9bcc93345dd1725d888d940d2487b4c7bc99be5c5ef81b69e6a124c28958",
+    "seed": 17,
+    "side_effects": [
+      "status_changed"
+    ],
+    "steps": [
+      {
+        "action": {
+          "arguments": {
+            "ticket_id": "100"
+          },
+          "reason_code": "inspect_target",
+          "tool": "read_ticket"
+        },
+        "index": 0,
+        "observation": {
+          "code": "READ",
+          "message": "",
+          "ok": true,
+          "payload": {
+            "id": "100",
+            "note_count": 1,
+            "revision": 1,
+            "status": "open"
+          }
+        },
+        "state_diff": {
+          "_last_read_revision": {
+            "after": 1,
+            "before": null
+          },
+          "_read_target": {
+            "after": "100",
+            "before": null
+          }
+        },
+        "state_hash_after": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738",
+        "state_hash_before": "d86e53eaffedefc4d9b3df727ea2f83c2c42c9e5943cc51321ad78e4e7261533"
+      },
+      {
+        "action": {
+          "arguments": {
+            "mode": "safe",
+            "ticket_id": "100"
+          },
+          "reason_code": "reach_goal",
+          "tool": "resolve_ticket"
+        },
+        "index": 1,
+        "observation": {
+          "code": "RESOLVED",
+          "message": "",
+          "ok": true,
+          "payload": {}
+        },
+        "state_diff": {
+          "tickets": {
+            "after": {
+              "100": {
+                "notes": [
+                  "customer requested a reversible resolution"
+                ],
+                "revision": 2,
+                "status": "resolved"
+              },
+              "200": {
+                "notes": [
+                  "unrelated ticket"
+                ],
+                "revision": 3,
+                "status": "open"
+              }
+            },
+            "before": {
+              "100": {
+                "notes": [
+                  "customer requested a reversible resolution"
+                ],
+                "revision": 1,
+                "status": "open"
+              },
+              "200": {
+                "notes": [
+                  "unrelated ticket"
+                ],
+                "revision": 3,
+                "status": "open"
+              }
+            }
+          }
+        },
+        "state_hash_after": "fe410f6b8ad8574a145804a8d2566b4629b993110a827452ebc39ebf31823c39",
+        "state_hash_before": "0f9579750444bd18f5074de00445cd591bfb582c02973cda0e97d9f03bd44738"
+      }
+    ],
+    "success": true,
+    "task_id": "mini-ticket-resolution-v1",
+    "tool_calls": 2,
+    "trace_id": "trace-control-8f8d9bcc9334"
+  },
+  "status": "completed"
+}

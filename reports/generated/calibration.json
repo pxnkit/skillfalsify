@@ -1,0 +1,14 @@
+{
+  "calibration_id": "cal-ef226f3dac60",
+  "confidence_delta": 0.1,
+  "coverage": 0.2,
+  "empirical_risk": 0.0,
+  "exchangeability_scope": "mini_skillfalsify/v1 registered operator mixture",
+  "guarantee_available": true,
+  "method": "conformal_risk_control",
+  "risk_threshold": 0.2363728629170593,
+  "risk_upper_bound": 0.21490368384648434,
+  "sample_count": 30,
+  "shift_reason": null,
+  "target_risk": 0.35
+}

@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "require_hard_contracts": true,
+  "require_environment_compatibility": true,
+  "block_dominating_counterexample": true,
+  "fallback": "USE_GENERAL_AGENT",
+  "shift_action": "ABSTAIN"
+}
