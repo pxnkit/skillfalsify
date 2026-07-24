@@ -114,12 +114,13 @@ class SearchEngine:
                 )
             )
 
-        search_id = f"search-{content_hash({
-            'procedure': procedure.id,
-            'policy': policy,
-            'budget': budget,
-            'seed': seed,
-        })[:12]}"
+        search_identity = {
+            "procedure": procedure.id,
+            "policy": policy,
+            "budget": budget,
+            "seed": seed,
+        }
+        search_id = f"search-{content_hash(search_identity)[:12]}"
         return SearchResult(
             search_id=search_id,
             policy=policy.value,

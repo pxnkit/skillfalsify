@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="apps/web/public/og.png" alt="FALSIFY, learning where agent experience stops working" width="100%">
-
   <h1>FALSIFY</h1>
   <p><strong>Active minimal-counterexample discovery for selective procedural memory</strong></p>
   <p>

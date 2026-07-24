@@ -203,12 +203,13 @@ class FalsifyPipeline:
             "guarantee_scope": context.calibration.exchangeability_scope,
         }
         ledger_valid, ledger_errors = self.ledger.verify_chain()
-        run_id = f"run-{content_hash({
-            'seed': seed,
-            'procedure': procedure.content_hash,
-            'certificate': certificate.artifact_hash,
-            'model': context.model.model_version,
-        })[:14]}"
+        run_identity = {
+            "seed": seed,
+            "procedure": procedure.content_hash,
+            "certificate": certificate.artifact_hash,
+            "model": context.model.model_version,
+        }
+        run_id = f"run-{content_hash(run_identity)[:14]}"
         metrics = {
             "run_id": run_id,
             "experiment": experiment_summary,

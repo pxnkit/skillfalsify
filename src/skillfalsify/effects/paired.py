@@ -138,12 +138,13 @@ class PairedRunner:
         treatment_utility = self._utility(treatment, planning_overhead=0.01)
         effect = round(treatment_utility - control_utility, 6)
         label = self._label(control, treatment, effect, control_replay, treatment_replay)
-        experiment_id = f"exp-{content_hash({
-            'task': task.contract.contract_hash,
-            'procedure': procedure.content_hash,
-            'seed': seed,
-            'mutation': mutation_program,
-        })[:14]}"
+        experiment_identity = {
+            "task": task.contract.contract_hash,
+            "procedure": procedure.content_hash,
+            "seed": seed,
+            "mutation": mutation_program,
+        }
+        experiment_id = f"exp-{content_hash(experiment_identity)[:14]}"
         return PairedResult(
             experiment_id=experiment_id,
             task_id=task.contract.id,

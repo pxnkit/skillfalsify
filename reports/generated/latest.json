@@ -540,7 +540,7 @@
     "calibration_status": "calibrated",
     "confidence": 0.7850963161535156,
     "content_hash": "2907b3093e760bb7d445687869318205efc69ed28dc899b921745c7ceb4b8b34",
-    "created_at": "2026-07-24T23:11:04.802696Z",
+    "created_at": "2026-07-24T23:27:11.445222Z",
     "expected_observations": [
       "READ",
       "RESOLVED"
